@@ -52,6 +52,21 @@ Bank-Loan-Analysis/
 - Monthly and Month-to-Date Trends
 - Funded Amount and Amount Received Analysis
 
+## Dashboard Preview
+
+### Cover Page
+![Dashboard Cover](images/dashboard_cover.png)
+
+### Dashboard Page 1
+![Dashboard Page 1](images/dashboard_page_1.png)
+
+### Dashboard Page 2
+![Dashboard Page 2](images/dashboard_page_2.png)
+
+### Dashboard Page 3
+![Dashboard Page 3](images/dashboard_page_3.png)
+
+
 ## How to Run
 1. Clone or download this repository.
 2. Install the required Python libraries.
