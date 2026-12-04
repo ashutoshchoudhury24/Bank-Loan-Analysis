@@ -62,6 +62,10 @@ Bank-Loan-Analysis/
 
 **Note:** The file paths currently used in the notebooks are specific to my local system. Update them before running the notebooks on another system.
 
+## Project Demonstration
+[Watch the Bank Loan Analysis Project on LinkedIn](https://lnkd.in/p/g9ceYDs3)
+
+
 ## Author
 **Ashutosh Choudhury**
 
